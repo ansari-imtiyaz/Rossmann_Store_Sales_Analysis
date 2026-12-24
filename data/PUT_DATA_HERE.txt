@@ -1,0 +1,1 @@
+Put train.csv and store.csv from Kaggle in this folder.
